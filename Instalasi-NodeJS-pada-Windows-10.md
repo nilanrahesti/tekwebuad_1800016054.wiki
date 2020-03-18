@@ -4,6 +4,8 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berba
 
 **Ekosistem sistem operasi**
 
+Laptop asus x453m, OS: FREE DOS, prossesor : Intel BYT-M 2core 2840, up to 2.58Ghz, Memory : RAM 2GB
+
 **Langkah-langkah untuk melakukan instalasi nodeJS**
 
 **Hasil instalasi nodeJS**
