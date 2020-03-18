@@ -20,3 +20,4 @@ Laptop asus x453m, OS: FREE DOS, prossesor : Intel BYT-M 2core 2840, up to 2.58G
 
 **Hasil instalasi nodeJS**
 
+![IMG_20200318_152624](https://user-images.githubusercontent.com/62325707/76940675-44fb8300-692d-11ea-864c-667979b0d66f.jpg)
