@@ -8,4 +8,15 @@ Laptop asus x453m, OS: FREE DOS, prossesor : Intel BYT-M 2core 2840, up to 2.58G
 
 **Langkah-langkah untuk melakukan instalasi nodeJS**
 
+1. Download Node.JS Installer pada website resminya.
+
+2. Jalankan file msi yang sudah didownload.
+
+3. Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai.
+
+4.  Selanjutnya restart computer kalian agar node js dapat terinstall dengan sempurna.
+
+5. Untuk mengetahui apakah nodeJS sudah terinstall bisa menggunakan cmd dengan perintah node -v dan npm -v.
+
 **Hasil instalasi nodeJS**
+
